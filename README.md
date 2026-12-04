@@ -4,6 +4,7 @@ Release notes for every production deployment across all eSchool servers.
 
 | Date | Release |
 |------|---------|
+| 04-12-2026 | [v2026.12.04](releases/v2026.12.04.md) |
 | 02-12-2026 | [v2026.12.02](releases/v2026.12.02.md) |
 | 01-12-2026 | [v2026.12.01](releases/v2026.12.01.md) |
 | 28-11-2026 | [v2026.11.28](releases/v2026.11.28.md) |
